@@ -1,0 +1,49 @@
+body
+{
+    background-color: white;
+}
+
+h1
+{
+    text-align: center;
+}
+
+.contenu
+{
+    text-align: center;
+}
+
+img
+{
+    margin-left: 250px;
+    margin-right: 100px;
+    border-radius: 10px;
+}
+
+
+.choix
+{
+    display: flex;
+}
+
+
+
+
+#vie
+{
+    margin-top: 20px;
+    margin-left: 10px;
+}
+#armure
+{
+
+    margin-top: 20px;
+    margin-left: -16px;
+}
+
+#Force
+{
+    margin-top: 20px;
+    margin-left: -3px;
+}
+
